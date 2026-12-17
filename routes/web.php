@@ -1,7 +1,10 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\PromoController;
 
 Route::get('/', function () {
-    return view('welcome');
+    return redirect()->route('promos.index');
 });
+
+Route::resource('promos', PromoController::class);
